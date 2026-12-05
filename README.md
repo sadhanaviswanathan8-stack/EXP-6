@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Sadhana V | **Reg. No.:** |26006163 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |05.12.2026| **Batch / Section:** |26ODJ166 |
 
 ---
 
@@ -47,7 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="1600" height="1143" alt="61" src="https://github.com/user-attachments/assets/45c8cb99-a85e-4c29-9745-4b1232bb118a" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -57,13 +58,12 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="1231" height="557" alt="Screenshot 2026-12-05 221731" src="https://github.com/user-attachments/assets/0c5b0f3f-89b3-4784-86dd-48a4816cc8d0" />
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
-
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="1237" height="537" alt="Screenshot 2026-12-05 221752" src="https://github.com/user-attachments/assets/cc03293c-7b52-419b-ab6c-f0d5a06686dc" />
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
@@ -74,32 +74,13 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ### A. Positive displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+|:---:|:---:|:---
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+
 
 ## FORMULA
 
@@ -108,6 +89,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ΔVo – change in output voltage; Δx – corresponding change in core displacement.
 
 ## MODEL GRAPH
+<img width="1333" height="1600" alt="62" src="https://github.com/user-attachments/assets/1df1db86-34af-4940-9138-1406eea18e45" />
+
 
 ### Displacement vs output voltage (positive and negative directions)
 
